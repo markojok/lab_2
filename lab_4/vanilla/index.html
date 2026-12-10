@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторна робота №4 — JavaScript</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Хращевський Марко</h1>
+      <button id="theme-toggle" type="button">Нічна тема</button>
+    </header>
+
+    <main>
+      <section aria-labelledby="reviews-title">
+        <h2 id="reviews-title">Відгуки попередніх роботодавців</h2>
+        <div id="reviews" class="reviews">Завантаження…</div>
+      </section>
+    </main>
+
+    <footer id="system-info-footer">
+      <h2>Системна інформація</h2>
+      <dl id="local-storage-list"></dl>
+    </footer>
+
+    <div id="contact-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="contact-title">Форма зворотного зв'язку</h2>
+          <button id="close-contact" type="button">Закрити</button>
+        </div>
+        <form id="contact-form" action="hhttps://formspree.io/f/mzegdkzy" method="POST">
+          <label>
+            Ім’я
+            <input type="text" name="name" autocomplete="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+          <label>
+            Номер телефону
+            <input type="tel" name="phone" autocomplete="tel" required />
+          </label>
+          <label>
+            Повідомлення
+            <textarea name="message" required></textarea>
+          </label>
+          <button type="submit">Надіслати</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
